@@ -1,0 +1,83 @@
+1080 of 1080 runs (M1, M3, M5); complete seeds 30
+
+mean per run over the 12 cells
+market                                                  M1         M3         M5
+requests                                         12129.128  12129.731  12128.158
+lots funded                                      10118.617  11172.914  11111.064
+lots unfunded                                     2010.511    956.817   1017.094
+requests funded %                                   83.428     92.111     91.616
+principal financed Rs M                           5015.375   5582.932   5553.329
+APR % (by loans)                                     7.004      6.292      6.229
+APR % (by principal)                                 7.163      6.298      6.235
+lender profit, all Rs M                              3.003      2.543      2.312
+lenders with a loss                                  1.472      3.794      3.756
+unpaid principal Rs M                                9.272     10.199     10.166
+interest and penalty paid Rs M                      12.275     12.742     12.478
+wholesalers keep Rs M                               83.968     94.326     94.007
+wholesaler margin after finance %                    1.667      1.683      1.686
+loss-making lots %                                   2.275      2.294      2.292
+chain total S Rs M                                  86.971     96.869     96.319
+open loans at end                                    0.000      0.000      0.000
+low-risk wholesalers: requests funded %             83.471     92.126     91.589
+low-risk wholesalers: APR %                          7.002      6.293      6.229
+low-risk wholesalers: margin after finance %         1.749      1.765      1.769
+medium-risk wholesalers: requests funded %          83.413     92.111     91.644
+medium-risk wholesalers: APR %                       7.009      6.293      6.231
+medium-risk wholesalers: margin after finance %      1.744      1.761      1.765
+high-risk wholesalers: requests funded %            83.402     92.097     91.618
+high-risk wholesalers: APR %                         7.001      6.291      6.228
+high-risk wholesalers: margin after finance %        1.513      1.527      1.530
+
+M5 minus M1, paired by seed: difference [95 % bootstrap interval], seeds higher
+  requests                                 -0.969 [   -5.714,    +3.536]  16/30
+  lots funded                            +992.447 [ +974.086, +1010.673]  30/30
+  lots unfunded                          -993.417 [-1010.761,  -975.336]  0/30
+  requests funded %                        +8.188 [   +8.039,    +8.332]  30/30
+  principal financed Rs M                +537.955 [ +528.702,  +546.903]  30/30
+  APR % (by loans)                         -0.775 [   -0.805,    -0.745]  0/30
+  APR % (by principal)                     -0.928 [   -0.958,    -0.898]  0/30
+  lender profit, all Rs M                  -0.691 [   -0.767,    -0.615]  0/30
+  lenders with a loss                      +2.283 [   +2.192,    +2.378]  30/30
+  unpaid principal Rs M                    +0.894 [   +0.829,    +0.960]  30/30
+  interest and penalty paid Rs M           +0.203 [   +0.152,    +0.252]  28/30
+  wholesalers keep Rs M                   +10.039 [   +9.847,   +10.230]  30/30
+  wholesaler margin after finance %        +0.019 [   +0.018,    +0.020]  30/30
+  loss-making lots %                       +0.017 [   -0.007,    +0.040]  21/30
+  chain total S Rs M                       +9.348 [   +9.150,    +9.549]  30/30
+  open loans at end                        +0.000 [   +0.000,    +0.000]  0/30
+  low-risk wholesalers: requests funded %     +8.118 [   +7.936,    +8.281]  30/30
+  low-risk wholesalers: APR %              -0.773 [   -0.801,    -0.743]  0/30
+  low-risk wholesalers: margin after finance %     +0.020 [   +0.019,    +0.021]  30/30
+  medium-risk wholesalers: requests funded %     +8.231 [   +8.072,    +8.385]  30/30
+  medium-risk wholesalers: APR %           -0.779 [   -0.813,    -0.743]  0/30
+  medium-risk wholesalers: margin after finance %     +0.020 [   +0.019,    +0.022]  30/30
+  high-risk wholesalers: requests funded %     +8.216 [   +8.066,    +8.367]  30/30
+  high-risk wholesalers: APR %             -0.773 [   -0.802,    -0.744]  0/30
+  high-risk wholesalers: margin after finance %     +0.017 [   +0.015,    +0.018]  30/30
+
+M5 minus M3, paired by seed: difference [95 % bootstrap interval], seeds higher
+  requests                                 -1.572 [   -6.909,    +3.348]  17/30
+  lots funded                             -61.850 [  -85.089,   -38.547]  3/30
+  lots unfunded                           +60.278 [  +39.052,   +80.720]  26/30
+  requests funded %                        -0.495 [   -0.668,    -0.324]  4/30
+  principal financed Rs M                 -29.603 [  -40.943,   -18.264]  4/30
+  APR % (by loans)                         -0.063 [   -0.104,    -0.023]  9/30
+  APR % (by principal)                     -0.063 [   -0.102,    -0.021]  9/30
+  lender profit, all Rs M                  -0.231 [   -0.310,    -0.149]  4/30
+  lenders with a loss                      -0.039 [   -0.133,    +0.050]  14/30
+  unpaid principal Rs M                    -0.033 [   -0.099,    +0.031]  14/30
+  interest and penalty paid Rs M           -0.264 [   -0.346,    -0.182]  6/30
+  wholesalers keep Rs M                    -0.319 [   -0.561,    -0.070]  8/30
+  wholesaler margin after finance %        +0.003 [   +0.002,    +0.005]  21/30
+  loss-making lots %                       -0.001 [   -0.026,    +0.023]  17/30
+  chain total S Rs M                       -0.550 [   -0.804,    -0.283]  7/30
+  open loans at end                        +0.000 [   +0.000,    +0.000]  0/30
+  low-risk wholesalers: requests funded %     -0.537 [   -0.707,    -0.368]  3/30
+  low-risk wholesalers: APR %              -0.064 [   -0.105,    -0.024]  10/30
+  low-risk wholesalers: margin after finance %     +0.003 [   +0.002,    +0.005]  22/30
+  medium-risk wholesalers: requests funded %     -0.467 [   -0.665,    -0.272]  4/30
+  medium-risk wholesalers: APR %           -0.063 [   -0.104,    -0.023]  9/30
+  medium-risk wholesalers: margin after finance %     +0.004 [   +0.002,    +0.005]  23/30
+  high-risk wholesalers: requests funded %     -0.480 [   -0.661,    -0.294]  5/30
+  high-risk wholesalers: APR %             -0.063 [   -0.103,    -0.022]  9/30
+  high-risk wholesalers: margin after finance %     +0.003 [   +0.001,    +0.005]  20/30

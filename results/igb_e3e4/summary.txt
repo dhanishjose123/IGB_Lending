@@ -1,0 +1,99 @@
+E3 constant capital, no shock, no floor; Rs M
+
+mean profit per run by capital
+capital                   25     50     100
+method                                     
+CB-4                    0.157  1.152  0.193
+FH-UCB                  2.410  3.337  3.254
+GP-UCB                  2.395  3.197  2.408
+IGB                     2.461  3.506  3.800
+LinUCB (profit + util)  1.740  1.326  2.236
+LinUCB (profit)         1.842  1.560  2.398
+SRS                     2.452  3.509  4.523
+UCB1 (profit)           1.574  2.247  1.189
+
+mean rate % and utilisation %
+                        rate  utilisation
+method                                   
+CB-4                    24.0         14.8
+FH-UCB                   9.5         72.7
+GP-UCB                  10.2         75.3
+IGB                      9.8         76.1
+LinUCB (profit + util)  10.9         80.7
+LinUCB (profit)          9.2         85.0
+SRS                      9.7         80.3
+UCB1 (profit)           14.3         62.3
+
+total over 25/50/100M per seed
+method
+SRS                       10.484
+IGB                        9.768
+FH-UCB                     9.001
+GP-UCB                     8.001
+LinUCB (profit)            5.800
+LinUCB (profit + util)     5.302
+UCB1 (profit)              5.010
+CB-4                       1.501
+  IGB - CB-4: +8.267 [+7.464, +8.991], IGB higher in 10/10 seeds
+  IGB - FH-UCB: +0.767 [+0.310, +1.187], IGB higher in 7/10 seeds
+  IGB - GP-UCB: +1.767 [+1.192, +2.270], IGB higher in 9/10 seeds
+  IGB - LinUCB (profit + util): +4.466 [+4.262, +4.667], IGB higher in 10/10 seeds
+  IGB - LinUCB (profit): +3.968 [+3.708, +4.193], IGB higher in 10/10 seeds
+  IGB - SRS: -0.716 [-1.067, -0.370], IGB higher in 1/10 seeds
+  IGB - UCB1 (profit): +4.758 [+4.633, +4.871], IGB higher in 10/10 seeds
+
+E4 capital 25M -> 100M -> 25M, no floor; Rs M
+
+mean profit by phase
+phase                       1      2      3
+method                                     
+CB-4                    0.099 -0.000  0.000
+FH-UCB                  1.096  0.306  1.175
+GP-UCB                  1.076  1.223  0.657
+IGB                     1.056  1.879  1.322
+LinUCB (profit + util)  0.661  0.732  0.636
+LinUCB (profit)         0.810  1.073  0.764
+SRS                     1.082  2.057  1.328
+UCB1 (profit)           0.728  0.610  0.779
+
+mean rate % by phase
+phase                      1     2     3
+method                                  
+CB-4                    24.8  28.4  28.4
+FH-UCB                  12.2  12.1  12.7
+GP-UCB                  12.3   5.1   9.9
+IGB                     13.5   6.4  11.4
+LinUCB (profit + util)  13.8  13.2  11.8
+LinUCB (profit)         12.5   7.2  10.4
+SRS                     13.1   6.4  10.9
+UCB1 (profit)           13.5  15.1  13.5
+
+mean utilisation % by phase
+phase                      1     2     3
+method                                  
+CB-4                    14.0   0.0   0.0
+FH-UCB                  83.0  12.0  77.0
+GP-UCB                  82.0  76.0  76.0
+IGB                     80.0  68.0  88.0
+LinUCB (profit + util)  76.0  46.0  83.0
+LinUCB (profit)         85.0  72.0  83.0
+SRS                     81.0  75.0  90.0
+UCB1 (profit)           83.0  26.0  84.0
+
+total per seed
+method
+SRS                       4.467
+IGB                       4.258
+GP-UCB                    2.956
+LinUCB (profit)           2.646
+FH-UCB                    2.577
+UCB1 (profit)             2.117
+LinUCB (profit + util)    2.029
+CB-4                      0.099
+  IGB - CB-4: +4.158 [+4.039, +4.285], IGB higher in 10/10 seeds
+  IGB - FH-UCB: +1.680 [+1.545, +1.815], IGB higher in 10/10 seeds
+  IGB - GP-UCB: +1.301 [+1.104, +1.507], IGB higher in 10/10 seeds
+  IGB - LinUCB (profit + util): +2.229 [+2.023, +2.408], IGB higher in 10/10 seeds
+  IGB - LinUCB (profit): +1.612 [+1.390, +1.863], IGB higher in 10/10 seeds
+  IGB - SRS: -0.209 [-0.384, -0.012], IGB higher in 3/10 seeds
+  IGB - UCB1 (profit): +2.141 [+1.969, +2.332], IGB higher in 10/10 seeds

@@ -1,0 +1,4 @@
+all cells: test seeds 59101-59130, total per seed, Rs M
+SRS 16.611   best fixed rate per cell (chosen on dev seeds) 19.431
+SRS - fixed -2.820 [-3.139, -2.512], SRS higher in 0 of 30 seeds, Wilcoxon p 1.86e-09
+SRS as a share of it: 85.5%

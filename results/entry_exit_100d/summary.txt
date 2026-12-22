@@ -1,0 +1,11 @@
+seeds with both methods: 30
+
+mean per run (profit Rs M)
+        profit    lur    rate  utilisation
+method                                    
+IGB      3.149  1.100  10.400       68.998
+SRS      3.025  1.094  10.372       65.862
+
+IGB - SRS profit: +0.124 [-0.072, +0.301], IGB higher in 20/30 seeds
+
+runs with a loss: {}

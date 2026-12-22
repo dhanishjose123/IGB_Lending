@@ -1,0 +1,17 @@
+IGB under changed borrower assumptions; profit per seed summed over the cells, Rs M
+best fixed = in each cell the fixed lender of the same market (3-21 %) with the highest mean profit, chosen with hindsight
+
+== base setting: 30 seeds
+  IGB 14.751, LUR 5.221, best_fixed 17.628; IGB = 83.7 % of best fixed
+  IGB - LUR: +9.530 [+9.162, +9.900], IGB higher in 30/30 seeds
+  IGB - best_fixed: -2.878 [-3.252, -2.508], IGB higher in 0/30 seeds
+
+== flat risk curve: 30 seeds
+  IGB 15.120, LUR 5.274, best_fixed 17.745; IGB = 85.2 % of best fixed
+  IGB - LUR: +9.846 [+9.340, +10.331], IGB higher in 30/30 seeds
+  IGB - best_fixed: -2.625 [-3.134, -2.131], IGB higher in 0/30 seeds
+
+== steep risk curve: 30 seeds
+  IGB 15.082, LUR 5.176, best_fixed 17.677; IGB = 85.3 % of best fixed
+  IGB - LUR: +9.905 [+9.417, +10.362], IGB higher in 30/30 seeds
+  IGB - best_fixed: -2.596 [-3.133, -2.062], IGB higher in 1/30 seeds

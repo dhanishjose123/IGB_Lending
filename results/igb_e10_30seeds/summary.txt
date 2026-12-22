@@ -1,0 +1,38 @@
+== all 30 seeds: 30 complete seeds, 1800 runs
+profit summed over the 60 settings, mean per seed (Rs M)
+IGB            46.82
+LUR            25.97
+fixed5         24.79
+best_of_run    54.63
+IGB as a share of the best fixed rate of each run: 85.7 %
+IGB - LUR: +20.85 [+19.16, +22.56], 80 % more, IGB higher in 30/30 seeds
+IGB - fixed5: +22.03 [+19.79, +24.30], 89 % more, IGB higher in 30/30 seeds
+runs with a loss: 112 of 1800; settings with a loss on average: 2 of 60
+
+== new seeds 75001-75020 alone: 20 complete seeds, 1200 runs
+profit summed over the 60 settings, mean per seed (Rs M)
+IGB            47.55
+LUR            26.03
+fixed5         24.21
+best_of_run    54.65
+IGB as a share of the best fixed rate of each run: 87.0 %
+IGB - LUR: +21.52 [+19.23, +23.78], 83 % more, IGB higher in 20/20 seeds
+IGB - fixed5: +23.35 [+20.40, +26.33], 96 % more, IGB higher in 20/20 seeds
+runs with a loss: 63 of 1200; settings with a loss on average: 2 of 60
+
+== earlier seeds 59301-59310 alone: 10 complete seeds, 600 runs
+profit summed over the 60 settings, mean per seed (Rs M)
+IGB            45.36
+LUR            25.84
+fixed5         25.95
+best_of_run    54.57
+IGB as a share of the best fixed rate of each run: 83.1 %
+IGB - LUR: +19.52 [+17.51, +21.64], 76 % more, IGB higher in 10/10 seeds
+IGB - fixed5: +19.41 [+16.61, +22.21], 75 % more, IGB higher in 10/10 seeds
+runs with a loss: 49 of 600; settings with a loss on average: 3 of 60
+
+E9: best of the seven fixed rates in each setting (no rate = not lending, when all lose)
+  all 30 seeds: best per setting 51.58 Rs M per seed; IGB earns 90.8 % of it; IGB - best -4.75 [-6.27, -3.21], IGB higher in 3/30 seeds
+  new seeds: best per setting 51.62 Rs M per seed; IGB earns 92.1 % of it; IGB - best -4.07 [-5.90, -2.28], IGB higher in 3/20 seeds
+  earlier seeds: best per setting 52.09 Rs M per seed; IGB earns 87.1 % of it; IGB - best -6.73 [-9.25, -4.15], IGB higher in 1/10 seeds
+  best rate the same on the earlier and the new seeds in 52 of 60 settings

@@ -1,0 +1,34 @@
+{
+  "features": [
+    "default_rate",
+    "avg_delay_ratio",
+    "profit_pct",
+    "log_closed_loans"
+  ],
+  "intercept": -0.8208642211624287,
+  "weights": [
+    57.0901128146246,
+    0.981463115752054,
+    -50.93029695282623,
+    -0.3095228466747218
+  ],
+  "train_seeds": [
+    9001,
+    9002,
+    9003,
+    9004,
+    9005,
+    9006
+  ],
+  "validation_seeds": [
+    9101,
+    9102,
+    9103
+  ],
+  "n_train_loans": 62116,
+  "train_default_rate": 0.29456178762315666,
+  "n_validation_loans": 31076,
+  "validation_default_rate": 0.2945359763161282,
+  "validation_auc": 0.9941316313841391,
+  "validation_log_loss": 0.10065360920843493
+}
